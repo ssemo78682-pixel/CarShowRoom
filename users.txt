@@ -1,0 +1,5 @@
+sama,0210,customer,
+afnann,1233,customer,
+admin,,owner,123456789
+
+
