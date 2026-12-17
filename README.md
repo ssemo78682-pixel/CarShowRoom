@@ -1,4 +1,5 @@
 # Car Showroom
+![Uploading image.png…]()
 
 A Windows desktop application for a car showroom, built in C# with Windows Forms.
 Customers browse the cars on display and save the ones they like; the owner
