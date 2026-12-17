@@ -1,5 +1,6 @@
 # Car Showroom
-![Uploading image.png…]()
+<img width="1370" height="772" alt="ec9a11d4-237f-428e-8b31-07f053e50449" src="https://github.com/user-attachments/assets/29622f1b-7edf-4e36-89c4-41c566bf98e0" />
+
 
 A Windows desktop application for a car showroom, built in C# with Windows Forms.
 Customers browse the cars on display and save the ones they like; the owner
